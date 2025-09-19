@@ -1,0 +1,4 @@
+# Minimal dependencies for the CLI tool
+transformers>=4.40.0
+pillow>=10.0.0
+ultralytics>=8.2.0
